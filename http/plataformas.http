@@ -1,0 +1,34 @@
+@baseUrl = http://localhost:3000
+
+### Listar plataformas
+GET {{baseUrl}}/plataformas
+
+### Buscar plataforma por ID
+GET {{baseUrl}}/plataformas/1
+
+### Cadastrar plataforma
+POST {{baseUrl}}/plataformas
+Content-Type: application/json
+
+{
+  "nome": "PlayStation"
+}
+
+### Atualizar plataforma inteira
+PUT {{baseUrl}}/plataformas/1
+Content-Type: application/json
+
+{
+  "nome": "PC"
+}
+
+### Atualizar parcialmente plataforma
+PATCH {{baseUrl}}/plataformas/1
+Content-Type: application/json
+
+{
+  "nome": "Xbox"
+}
+
+### Remover plataforma
+DELETE {{baseUrl}}/plataformas/1

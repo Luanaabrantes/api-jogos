@@ -1,0 +1,57 @@
+@baseUrl = http://localhost:3000
+
+### Listar jogos com gênero e plataformas
+GET {{baseUrl}}/jogos
+
+### Buscar jogo por ID com gênero e plataformas
+GET {{baseUrl}}/jogos/1
+
+### Cadastrar jogo
+POST {{baseUrl}}/jogos
+Content-Type: application/json
+
+{
+  "titulo": "",
+  "idGenero": 1
+}
+
+### Cadastrar jogo já com plataformas
+POST {{baseUrl}}/jogos
+Content-Type: application/json
+
+{
+  "titulo": "The Witcher 3",
+  "idGenero": 1,
+  "plataformasIds": [1, 2]
+}
+
+### Atualizar jogo inteiro
+PUT {{baseUrl}}/jogos/1
+Content-Type: application/json
+
+{
+  "titulo": "God of War Ragnarok",
+  "idGenero": 1
+}
+
+### Atualizar parcialmente jogo
+PATCH {{baseUrl}}/jogos/1
+Content-Type: application/json
+
+{
+  "titulo": "God of War"
+}
+
+### Relacionar jogo com plataformas
+POST {{baseUrl}}/jogos/1/plataformas
+Content-Type: application/json
+
+{
+  "plataformasIds": [1, 2, 3]
+}
+
+### Remover plataforma relacionada ao jogo
+DELETE {{baseUrl}}/jogos/1/plataformas/1
+
+### Remover jogo
+DELETE {{baseUrl}}/jogos/1

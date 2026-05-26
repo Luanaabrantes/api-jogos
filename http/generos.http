@@ -1,0 +1,34 @@
+@baseUrl = http://localhost:3000
+
+### Listar gêneros
+GET {{baseUrl}}/generos
+
+### Buscar gênero por ID
+GET {{baseUrl}}/generos/1
+
+### Cadastrar gênero
+POST {{baseUrl}}/generos
+Content-Type: application/json
+
+{
+  "nome": "Ação"
+}
+
+### Atualizar gênero inteiro
+PUT {{baseUrl}}/generos/1
+Content-Type: application/json
+
+{
+  "nome": "Aventura"
+}
+
+### Atualizar parcialmente gênero
+PATCH {{baseUrl}}/generos/1
+Content-Type: application/json
+
+{
+  "nome": "RPG"
+}
+
+### Remover gênero
+DELETE {{baseUrl}}/generos/1
